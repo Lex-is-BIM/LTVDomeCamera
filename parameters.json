@@ -1,0 +1,172 @@
+{
+    "metadata": {
+        "defaultName": "Камера видеонаблюдения купольная",
+        "description": "Камера видеонаблюдения купольная LTV",
+        "version": "1.0.0",
+        "author": "Эпов Алексей"
+    },
+    "styleParameters": [
+        {
+            "name": "General",
+            "text": "Общие",
+            "params": [
+                {
+                    "name": "Material",
+                    "text": "Материал",
+                    "type": "Id",
+                    "entityTypeId": "0abcb18f-0aaf-4509-bf89-5c5fad9d5d8b"
+                }
+            ]
+        },
+        {
+            "name": "Dimensions",
+            "text": "Размеры",
+            "params": [
+                {
+                    "name": "BaseDiameter",
+                    "text": "Диаметр основания",
+                    "type": "Length",
+                    "default": "110",
+                    "min": "50",
+                    "max": "1000"
+                },
+                {
+                    "name": "BaseHeight",
+                    "text": "Высота основания",
+                    "type": "Length",
+                    "default": "10",
+                    "min": "3",
+                    "max": "500"
+                }
+            ]
+        },
+        {
+            "name": "CameraRotation",
+            "text": "Поворот камеры",
+            "params": [
+                {
+                    "name": "CameraRotationAngle",
+                    "text": "Угол поворота камеры",
+                    "type": "Angle",
+                    "default": "-90",
+                    "min": "-120",
+                    "max": "120"
+                }
+            ]
+        },
+        {
+            "name": "Connection",
+            "text": "Подключение",
+            "params": [
+                {
+                    "name": "PortOffset",
+                    "text": "Смещение портов",
+                    "type": "Length",
+                    "default": "6",
+                    "min": "0",
+                    "max": "100"
+                },
+                {
+                    "name": "DistanceBetweenPorts",
+                    "text": "Расстояние между портами",
+                    "type": "Length",
+                    "default": "20",
+                    "min": "0",
+                    "max": "40"
+                },
+                {
+                    "name": "LocationPorts",
+                    "text": "Расположение портов",
+                    "type": "UserEnum",
+                    "default": "0",
+                    "items": [
+                        {
+                            "key": "0",
+                            "text": "Впереди"
+                        },
+                        {
+                            "key": "2",
+                            "text": "Сзади"
+                        },
+                        {
+                            "key": "3",
+                            "text": "Слева"
+                        },
+                        {
+                            "key": "1",
+                            "text": "Справа"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Symbol",
+            "text": "Символьное отображение",
+            "params": [
+                {
+                    "name": "Location",
+                    "text": "Размещение",
+                    "type": "UserEnum",
+                    "default": "1",
+                    "items": [
+                        {
+                            "key": "1",
+                            "text": "Настенное"
+                        },
+                        {
+                            "key": "2",
+                            "text": "Потолочное"
+                        }                        
+                    ]
+                },
+                {
+                    "name": "DiameterSymbol",
+                    "text": "Диаметр символа",
+                    "type": "Length",
+                    "default": "6",
+                    "min": "0",
+                    "max": "100"
+                },
+                {
+                    "name": "SymbolHorizontalOffset",
+                    "text": "Горизонтальное смещение символа",
+                    "type": "Length",
+                    "default": "0",
+                    "min": "-10000",
+                    "max": "10000"
+                },
+                {
+                    "name": "SymbolVerticalOffset",
+                    "text": "Вертикальное смещение символа",
+                    "type": "Length",
+                    "default": "0",
+                    "min": "-10000",
+                    "max": "10000"
+                }
+            ]
+        }
+    ],
+    "ports": [
+        {
+            "name": "Power",
+            "text": "Питание",
+            "flowDirection": "Inlet",
+            "systemCategories": [
+              "LightingCircuit",
+              "PowerCircuit",
+              "OtherElectricalSystem"
+            ]
+          },
+          {
+            "name": "Data",
+            "text": "Видеосигнал",
+            "flowDirection": "InletAndOutlet",
+            "systemCategories": [
+                "OtherElectricalSystem"
+
+            ]
+          }
+
+    ]
+}
